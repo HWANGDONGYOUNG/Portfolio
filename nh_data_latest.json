@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T11:10:44",
+  "fetched_at": "2026-12-11T23:53:21",
   "source": "NH투자증권 Namuh PLUG OpenAPI",
   "stocks": [
     {
@@ -53,11 +53,11 @@
             "chg_rate_abs": 4.95,
             "volume": 623330,
             "foreign_net": 22690,
-            "foreign_net_alt": 0,
+            "foreign_net_alt": 26087,
             "institution_net": -106523,
             "individual_net": 81247,
             "program_net": -19037,
-            "foreign_ratio": 18.4,
+            "foreign_ratio": 18.42,
             "chg_rate": -4.83
           },
           {
@@ -183,21 +183,7 @@
             "institution_net": 17433,
             "individual_net": -87503,
             "program_net": -38038,
-            "foreign_ratio": 18.81,
-            "chg_rate": 8.48
-          },
-          {
-            "date": "20261127",
-            "provisional": false,
-            "close": 121500,
-            "chg_rate_abs": 7.14,
-            "volume": 488929,
-            "foreign_net": 154707,
-            "foreign_net_alt": 187710,
-            "institution_net": -19188,
-            "individual_net": -133688,
-            "program_net": 134235,
-            "foreign_ratio": 18.75
+            "foreign_ratio": 18.81
           }
         ]
       },
@@ -216,7 +202,7 @@
           "to_date": "20261210",
           "foreign_sell_streak_days": 1,
           "foreign_5d_sum": -99240.0,
-          "foreign_prev5d_sum": 64390.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": -116678.0,
           "both_selling_latest": false
         }
@@ -277,11 +263,11 @@
             "chg_rate_abs": 0.48,
             "volume": 256540,
             "foreign_net": -33521,
-            "foreign_net_alt": 0,
+            "foreign_net_alt": -28565,
             "institution_net": 29999,
             "individual_net": -1906,
             "program_net": -31198,
-            "foreign_ratio": 49.38,
+            "foreign_ratio": 49.35,
             "chg_rate": -0.6
           },
           {
@@ -407,21 +393,7 @@
             "institution_net": -31345,
             "individual_net": 49407,
             "program_net": 135944,
-            "foreign_ratio": 49.39,
-            "chg_rate": -1.19
-          },
-          {
-            "date": "20261127",
-            "provisional": false,
-            "close": 176600,
-            "chg_rate_abs": 1.62,
-            "volume": 363638,
-            "foreign_net": -73848,
-            "foreign_net_alt": -93074,
-            "institution_net": -46817,
-            "individual_net": 39632,
-            "program_net": 6084,
-            "foreign_ratio": 49.48
+            "foreign_ratio": 49.39
           }
         ]
       },
@@ -440,7 +412,7 @@
           "to_date": "20261210",
           "foreign_sell_streak_days": 0,
           "foreign_5d_sum": 289.0,
-          "foreign_prev5d_sum": -50996.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": 1989.0,
           "both_selling_latest": false
         }
@@ -501,11 +473,11 @@
             "chg_rate_abs": 4.5,
             "volume": 1000588,
             "foreign_net": -40585,
-            "foreign_net_alt": 0,
+            "foreign_net_alt": -111572,
             "institution_net": -239686,
             "individual_net": 274838,
             "program_net": -242593,
-            "foreign_ratio": 78.22,
+            "foreign_ratio": 78.19,
             "chg_rate": -4.75
           },
           {
@@ -631,21 +603,7 @@
             "institution_net": -176547,
             "individual_net": 135847,
             "program_net": 400124,
-            "foreign_ratio": 78.05,
-            "chg_rate": 0.27
-          },
-          {
-            "date": "20261127",
-            "provisional": false,
-            "close": 145500,
-            "chg_rate_abs": 0.14,
-            "volume": 640455,
-            "foreign_net": 109640,
-            "foreign_net_alt": 88585,
-            "institution_net": -181048,
-            "individual_net": 71053,
-            "program_net": 91723,
-            "foreign_ratio": 78.04
+            "foreign_ratio": 78.05
           }
         ]
       },
@@ -664,7 +622,7 @@
           "to_date": "20261210",
           "foreign_sell_streak_days": 0,
           "foreign_5d_sum": 396722.0,
-          "foreign_prev5d_sum": 377769.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": -253475.0,
           "both_selling_latest": false
         }
@@ -725,11 +683,11 @@
             "chg_rate_abs": 3.96,
             "volume": 15840719,
             "foreign_net": -5098815,
-            "foreign_net_alt": 0,
+            "foreign_net_alt": -6867049,
             "institution_net": -1142104,
             "individual_net": 5994203,
             "program_net": -3272459,
-            "foreign_ratio": 45.98,
+            "foreign_ratio": 45.86,
             "chg_rate": -3.86
           },
           {
@@ -855,21 +813,7 @@
             "institution_net": -1067230,
             "individual_net": -4001612,
             "program_net": 3484268,
-            "foreign_ratio": 46.0,
-            "chg_rate": 6.46
-          },
-          {
-            "date": "20261127",
-            "provisional": false,
-            "close": 179500,
-            "chg_rate_abs": 4.79,
-            "volume": 14441255,
-            "foreign_net": 2567262,
-            "foreign_net_alt": 3779839,
-            "institution_net": 495416,
-            "individual_net": -3031577,
-            "program_net": 1747678,
-            "foreign_ratio": 45.91
+            "foreign_ratio": 46.0
           }
         ]
       },
@@ -888,7 +832,7 @@
           "to_date": "20261210",
           "foreign_sell_streak_days": 0,
           "foreign_5d_sum": -3665256.0,
-          "foreign_prev5d_sum": 13537718.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": -104920.0,
           "both_selling_latest": false
         }
@@ -949,11 +893,11 @@
             "chg_rate_abs": 0.88,
             "volume": 2550857,
             "foreign_net": -115562,
-            "foreign_net_alt": 0,
+            "foreign_net_alt": -105822,
             "institution_net": 190225,
             "individual_net": -67677,
             "program_net": -147077,
-            "foreign_ratio": 28.69,
+            "foreign_ratio": 28.68,
             "chg_rate": -1.13
           },
           {
@@ -1079,21 +1023,7 @@
             "institution_net": -406058,
             "individual_net": 630847,
             "program_net": -152377,
-            "foreign_ratio": 28.8,
-            "chg_rate": 3.08
-          },
-          {
-            "date": "20261127",
-            "provisional": false,
-            "close": 14620,
-            "chg_rate_abs": 5.18,
-            "volume": 3390758,
-            "foreign_net": 733708,
-            "foreign_net_alt": 1002436,
-            "institution_net": 154848,
-            "individual_net": -874283,
-            "program_net": 754062,
-            "foreign_ratio": 28.87
+            "foreign_ratio": 28.8
           }
         ]
       },
@@ -1112,7 +1042,7 @@
           "to_date": "20261210",
           "foreign_sell_streak_days": 0,
           "foreign_5d_sum": 1661730.0,
-          "foreign_prev5d_sum": -222639.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": -1976456.0,
           "both_selling_latest": false
         }
@@ -1173,11 +1103,11 @@
             "chg_rate_abs": 5.84,
             "volume": 3025740,
             "foreign_net": -795987,
-            "foreign_net_alt": 0,
+            "foreign_net_alt": -895456,
             "institution_net": -201753,
             "individual_net": 331009,
             "program_net": -566029,
-            "foreign_ratio": 49.29,
+            "foreign_ratio": 49.16,
             "chg_rate": -4.71
           },
           {
@@ -1303,21 +1233,7 @@
             "institution_net": -737277,
             "individual_net": -1134312,
             "program_net": 920068,
-            "foreign_ratio": 49.48,
-            "chg_rate": 12.42
-          },
-          {
-            "date": "20261127",
-            "provisional": false,
-            "close": 1111000,
-            "chg_rate_abs": 5.51,
-            "volume": 3034278,
-            "foreign_net": 367538,
-            "foreign_net_alt": 437894,
-            "institution_net": -240971,
-            "individual_net": -465786,
-            "program_net": 303610,
-            "foreign_ratio": 49.29
+            "foreign_ratio": 49.48
           }
         ]
       },
@@ -1336,7 +1252,7 @@
           "to_date": "20261210",
           "foreign_sell_streak_days": 6,
           "foreign_5d_sum": -2230551.0,
-          "foreign_prev5d_sum": 1910689.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": -549066.0,
           "both_selling_latest": false
         }
