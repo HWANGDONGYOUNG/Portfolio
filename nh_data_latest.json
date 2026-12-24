@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T01:57:50",
+  "fetched_at": "2026-12-24T14:17:59",
   "source": "NH투자증권 Namuh PLUG OpenAPI",
   "stocks": [
     {
@@ -13,32 +13,32 @@
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*LS ELECTRIC",
-          "stck_prpr": 156700,
+          "stck_prpr": 155800,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 1000,
-          "prdy_ctrt": 0.64,
+          "prdy_vrss": 100,
+          "prdy_ctrt": 0.06,
           "stck_oprc": 159900,
           "stck_hgpr": 160600,
           "stck_lwpr": 154900,
-          "acml_vol": 217420,
-          "acml_tr_pbmn": 34148,
-          "hoga_bsop_hour": "10:57:52"
+          "acml_vol": 441229,
+          "acml_tr_pbmn": 69061,
+          "hoga_bsop_hour": "20:00:00"
         },
         "KRX": {
           "market": "KRX",
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*LS ELECTRIC",
-          "stck_prpr": 156600,
+          "stck_prpr": 155800,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 900,
-          "prdy_ctrt": 0.58,
+          "prdy_vrss": 100,
+          "prdy_ctrt": 0.06,
           "stck_oprc": 158200,
           "stck_hgpr": 159500,
           "stck_lwpr": 154900,
-          "acml_vol": 114599,
-          "acml_tr_pbmn": 17958,
-          "hoga_bsop_hour": "10:57:53"
+          "acml_vol": 277760,
+          "acml_tr_pbmn": 43418,
+          "hoga_bsop_hour": "20:00:00"
         }
       },
       "investor": {
@@ -49,16 +49,16 @@
           {
             "date": "20261224",
             "provisional": true,
-            "close": 156600,
-            "chg_rate_abs": 0.58,
-            "volume": 114601,
-            "foreign_net": 0,
-            "foreign_net_alt": 0,
-            "institution_net": 0,
-            "individual_net": 0,
-            "program_net": 5281,
-            "foreign_ratio": 18.55,
-            "chg_rate": 0.0
+            "close": 155800,
+            "chg_rate_abs": 0.06,
+            "volume": 277760,
+            "foreign_net": 28900,
+            "foreign_net_alt": 22859,
+            "institution_net": 22615,
+            "individual_net": -51448,
+            "program_net": 40737,
+            "foreign_ratio": 18.57,
+            "chg_rate": -0.51
           },
           {
             "date": "20261223",
@@ -183,21 +183,7 @@
             "institution_net": -106523,
             "individual_net": 81247,
             "program_net": -19037,
-            "foreign_ratio": 18.42,
-            "chg_rate": -4.83
-          },
-          {
-            "date": "20261210",
-            "provisional": false,
-            "close": 153300,
-            "chg_rate_abs": 0.2,
-            "volume": 600989,
-            "foreign_net": -114204,
-            "foreign_net_alt": -106541,
-            "institution_net": 34142,
-            "individual_net": 76025,
-            "program_net": -8917,
-            "foreign_ratio": 18.4
+            "foreign_ratio": 18.42
           }
         ]
       },
@@ -206,9 +192,9 @@
           "from_date": "20261218",
           "to_date": "20261224",
           "foreign_sell_streak_days": 0,
-          "foreign_5d_sum": 85429.0,
+          "foreign_5d_sum": 114329.0,
           "foreign_prev5d_sum": 49526.0,
-          "institution_5d_sum": 108955.0,
+          "institution_5d_sum": 131570.0,
           "both_selling_latest": false
         },
         "confirmed_only": {
@@ -216,15 +202,15 @@
           "to_date": "20261223",
           "foreign_sell_streak_days": 1,
           "foreign_5d_sum": 79992.0,
-          "foreign_prev5d_sum": -59241.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": 155187.0,
           "both_selling_latest": false
         }
       },
-      "pnl_pct_vs_avg": -5.78,
+      "pnl_pct_vs_avg": -6.26,
       "prev_close_krx": 156600.0,
-      "chg_vs_prev_close": 0.0,
-      "chg_rate_vs_prev_close": 0.0
+      "chg_vs_prev_close": -800.0,
+      "chg_rate_vs_prev_close": -0.51
     },
     {
       "name": "KT&G",
@@ -237,32 +223,32 @@
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*KT&G",
-          "stck_prpr": 160200,
+          "stck_prpr": 159500,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 2400,
-          "prdy_ctrt": 1.48,
+          "prdy_vrss": 3100,
+          "prdy_ctrt": 1.91,
           "stck_oprc": 161800,
           "stck_hgpr": 162600,
-          "stck_lwpr": 160200,
-          "acml_vol": 54286,
-          "acml_tr_pbmn": 8736,
-          "hoga_bsop_hour": "10:57:55"
+          "stck_lwpr": 158400,
+          "acml_vol": 208832,
+          "acml_tr_pbmn": 33333,
+          "hoga_bsop_hour": "20:00:00"
         },
         "KRX": {
           "market": "KRX",
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*KT&G",
-          "stck_prpr": 160200,
+          "stck_prpr": 159500,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 2400,
-          "prdy_ctrt": 1.48,
+          "prdy_vrss": 3100,
+          "prdy_ctrt": 1.91,
           "stck_oprc": 161600,
           "stck_hgpr": 162000,
-          "stck_lwpr": 160200,
-          "acml_vol": 38889,
-          "acml_tr_pbmn": 6254,
-          "hoga_bsop_hour": "10:57:55"
+          "stck_lwpr": 158400,
+          "acml_vol": 171206,
+          "acml_tr_pbmn": 27309,
+          "hoga_bsop_hour": "20:00:00"
         }
       },
       "investor": {
@@ -273,16 +259,16 @@
           {
             "date": "20261224",
             "provisional": true,
-            "close": 160300,
-            "chg_rate_abs": 1.41,
-            "volume": 38896,
-            "foreign_net": 0,
-            "foreign_net_alt": 0,
-            "institution_net": 0,
-            "individual_net": 0,
-            "program_net": 1840,
-            "foreign_ratio": 49.5,
-            "chg_rate": -0.93
+            "close": 159500,
+            "chg_rate_abs": 1.91,
+            "volume": 171206,
+            "foreign_net": 1208,
+            "foreign_net_alt": -16090,
+            "institution_net": -53730,
+            "individual_net": 51948,
+            "program_net": 1896,
+            "foreign_ratio": 49.48,
+            "chg_rate": -1.42
           },
           {
             "date": "20261223",
@@ -407,21 +393,7 @@
             "institution_net": 29999,
             "individual_net": -1906,
             "program_net": -31198,
-            "foreign_ratio": 49.35,
-            "chg_rate": -0.6
-          },
-          {
-            "date": "20261210",
-            "provisional": false,
-            "close": 168000,
-            "chg_rate_abs": 0.3,
-            "volume": 396590,
-            "foreign_net": 36318,
-            "foreign_net_alt": 30132,
-            "institution_net": -61357,
-            "individual_net": 23444,
-            "program_net": 154219,
-            "foreign_ratio": 49.38
+            "foreign_ratio": 49.35
           }
         ]
       },
@@ -430,9 +402,9 @@
           "from_date": "20261218",
           "to_date": "20261224",
           "foreign_sell_streak_days": 0,
-          "foreign_5d_sum": 116571.0,
+          "foreign_5d_sum": 117779.0,
           "foreign_prev5d_sum": 25031.0,
-          "institution_5d_sum": -184224.0,
+          "institution_5d_sum": -237954.0,
           "both_selling_latest": false
         },
         "confirmed_only": {
@@ -440,15 +412,15 @@
           "to_date": "20261223",
           "foreign_sell_streak_days": 0,
           "foreign_5d_sum": 154431.0,
-          "foreign_prev5d_sum": 23489.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": -223691.0,
           "both_selling_latest": false
         }
       },
-      "pnl_pct_vs_avg": -6.46,
+      "pnl_pct_vs_avg": -6.87,
       "prev_close_krx": 161800.0,
-      "chg_vs_prev_close": -1600.0,
-      "chg_rate_vs_prev_close": -0.99
+      "chg_vs_prev_close": -2300.0,
+      "chg_rate_vs_prev_close": -1.42
     },
     {
       "name": "KB금융",
@@ -461,32 +433,32 @@
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*KB금융",
-          "stck_prpr": 144200,
+          "stck_prpr": 143500,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 1500,
-          "prdy_ctrt": 1.05,
+          "prdy_vrss": 800,
+          "prdy_ctrt": 0.56,
           "stck_oprc": 143400,
           "stck_hgpr": 144700,
           "stck_lwpr": 142800,
-          "acml_vol": 109224,
-          "acml_tr_pbmn": 15707,
-          "hoga_bsop_hour": "10:57:58"
+          "acml_vol": 334224,
+          "acml_tr_pbmn": 48107,
+          "hoga_bsop_hour": "20:00:00"
         },
         "KRX": {
           "market": "KRX",
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*KB금융",
-          "stck_prpr": 144200,
+          "stck_prpr": 143700,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 1500,
-          "prdy_ctrt": 1.05,
+          "prdy_vrss": 1000,
+          "prdy_ctrt": 0.7,
           "stck_oprc": 143500,
           "stck_hgpr": 144700,
           "stck_lwpr": 142800,
-          "acml_vol": 82999,
-          "acml_tr_pbmn": 11937,
-          "hoga_bsop_hour": "10:57:58"
+          "acml_vol": 272056,
+          "acml_tr_pbmn": 39156,
+          "hoga_bsop_hour": "20:00:00"
         }
       },
       "investor": {
@@ -497,16 +469,16 @@
           {
             "date": "20261224",
             "provisional": true,
-            "close": 144150,
-            "chg_rate_abs": 1.02,
-            "volume": 83000,
-            "foreign_net": 0,
-            "foreign_net_alt": 0,
-            "institution_net": 0,
-            "individual_net": 0,
-            "program_net": 13981,
-            "foreign_ratio": 78.22,
-            "chg_rate": 0.87
+            "close": 143700,
+            "chg_rate_abs": 0.7,
+            "volume": 272056,
+            "foreign_net": -19272,
+            "foreign_net_alt": -16199,
+            "institution_net": 30145,
+            "individual_net": -11254,
+            "program_net": 39496,
+            "foreign_ratio": 78.21,
+            "chg_rate": 0.56
           },
           {
             "date": "20261223",
@@ -631,21 +603,7 @@
             "institution_net": -239686,
             "individual_net": 274838,
             "program_net": -242593,
-            "foreign_ratio": 78.19,
-            "chg_rate": -4.75
-          },
-          {
-            "date": "20261210",
-            "provisional": false,
-            "close": 153600,
-            "chg_rate_abs": 0.32,
-            "volume": 1023244,
-            "foreign_net": 217147,
-            "foreign_net_alt": 210455,
-            "institution_net": -259579,
-            "individual_net": 40800,
-            "program_net": 254532,
-            "foreign_ratio": 78.22
+            "foreign_ratio": 78.19
           }
         ]
       },
@@ -653,10 +611,10 @@
         "with_today_provisional": {
           "from_date": "20261218",
           "to_date": "20261224",
-          "foreign_sell_streak_days": 0,
-          "foreign_5d_sum": 156604.0,
+          "foreign_sell_streak_days": 1,
+          "foreign_5d_sum": 137332.0,
           "foreign_prev5d_sum": -96647.0,
-          "institution_5d_sum": -20673.0,
+          "institution_5d_sum": 9472.0,
           "both_selling_latest": false
         },
         "confirmed_only": {
@@ -664,15 +622,15 @@
           "to_date": "20261223",
           "foreign_sell_streak_days": 0,
           "foreign_5d_sum": 245097.0,
-          "foreign_prev5d_sum": 32007.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": -94395.0,
           "both_selling_latest": false
         }
       },
-      "pnl_pct_vs_avg": -16.28,
+      "pnl_pct_vs_avg": -16.57,
       "prev_close_krx": 142900.0,
-      "chg_vs_prev_close": 1300.0,
-      "chg_rate_vs_prev_close": 0.91
+      "chg_vs_prev_close": 800.0,
+      "chg_rate_vs_prev_close": 0.56
     },
     {
       "name": "삼성전자",
@@ -685,32 +643,32 @@
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*삼성전자",
-          "stck_prpr": 183500,
+          "stck_prpr": 183900,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 2700,
-          "prdy_ctrt": 1.49,
+          "prdy_vrss": 3100,
+          "prdy_ctrt": 1.71,
           "stck_oprc": 184100,
-          "stck_hgpr": 184800,
+          "stck_hgpr": 185000,
           "stck_lwpr": 181600,
-          "acml_vol": 8483093,
-          "acml_tr_pbmn": 1554626,
-          "hoga_bsop_hour": "10:58:01"
+          "acml_vol": 20336489,
+          "acml_tr_pbmn": 3733393,
+          "hoga_bsop_hour": "20:00:00"
         },
         "KRX": {
           "market": "KRX",
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*삼성전자",
-          "stck_prpr": 183500,
+          "stck_prpr": 183900,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 2700,
-          "prdy_ctrt": 1.49,
+          "prdy_vrss": 3100,
+          "prdy_ctrt": 1.71,
           "stck_oprc": 184100,
-          "stck_hgpr": 184400,
+          "stck_hgpr": 185000,
           "stck_lwpr": 181600,
-          "acml_vol": 4425380,
-          "acml_tr_pbmn": 809944,
-          "hoga_bsop_hour": "10:58:02"
+          "acml_vol": 12222643,
+          "acml_tr_pbmn": 2242978,
+          "hoga_bsop_hour": "20:00:00"
         }
       },
       "investor": {
@@ -721,16 +679,16 @@
           {
             "date": "20261224",
             "provisional": true,
-            "close": 183600,
-            "chg_rate_abs": 1.55,
-            "volume": 4425405,
-            "foreign_net": 0,
-            "foreign_net_alt": 0,
-            "institution_net": 0,
-            "individual_net": 0,
-            "program_net": -312918,
-            "foreign_ratio": 45.56,
-            "chg_rate": 0.71
+            "close": 183900,
+            "chg_rate_abs": 1.71,
+            "volume": 12222643,
+            "foreign_net": -491854,
+            "foreign_net_alt": -170632,
+            "institution_net": 3004961,
+            "individual_net": -2521430,
+            "program_net": 20614,
+            "foreign_ratio": 45.55,
+            "chg_rate": 0.88
           },
           {
             "date": "20261223",
@@ -855,21 +813,7 @@
             "institution_net": -1142104,
             "individual_net": 5994203,
             "program_net": -3272459,
-            "foreign_ratio": 45.86,
-            "chg_rate": -3.86
-          },
-          {
-            "date": "20261210",
-            "provisional": false,
-            "close": 186700,
-            "chg_rate_abs": 2.36,
-            "volume": 25155133,
-            "foreign_net": 266257,
-            "foreign_net_alt": 538804,
-            "institution_net": 31607,
-            "individual_net": -281279,
-            "program_net": 7542740,
-            "foreign_ratio": 45.98
+            "foreign_ratio": 45.86
           }
         ]
       },
@@ -877,10 +821,10 @@
         "with_today_provisional": {
           "from_date": "20261218",
           "to_date": "20261224",
-          "foreign_sell_streak_days": 0,
-          "foreign_5d_sum": -3671911.0,
+          "foreign_sell_streak_days": 1,
+          "foreign_5d_sum": -4163765.0,
           "foreign_prev5d_sum": -18528490.0,
-          "institution_5d_sum": 4333332.0,
+          "institution_5d_sum": 7338293.0,
           "both_selling_latest": false
         },
         "confirmed_only": {
@@ -888,15 +832,15 @@
           "to_date": "20261223",
           "foreign_sell_streak_days": 0,
           "foreign_5d_sum": -5869816.0,
-          "foreign_prev5d_sum": -16064328.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": 6232939.0,
           "both_selling_latest": false
         }
       },
-      "pnl_pct_vs_avg": -16.68,
+      "pnl_pct_vs_avg": -16.5,
       "prev_close_krx": 182300.0,
-      "chg_vs_prev_close": 1200.0,
-      "chg_rate_vs_prev_close": 0.66
+      "chg_vs_prev_close": 1600.0,
+      "chg_rate_vs_prev_close": 0.88
     },
     {
       "name": "삼성중공업",
@@ -909,32 +853,32 @@
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*삼성중공업",
-          "stck_prpr": 16080,
+          "stck_prpr": 15900,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 50,
-          "prdy_ctrt": 0.31,
+          "prdy_vrss": 230,
+          "prdy_ctrt": 1.43,
           "stck_oprc": 16230,
           "stck_hgpr": 16450,
-          "stck_lwpr": 15970,
-          "acml_vol": 1196221,
-          "acml_tr_pbmn": 19360,
-          "hoga_bsop_hour": "10:58:03"
+          "stck_lwpr": 15810,
+          "acml_vol": 2723960,
+          "acml_tr_pbmn": 43674,
+          "hoga_bsop_hour": "20:00:00"
         },
         "KRX": {
           "market": "KRX",
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*삼성중공업",
-          "stck_prpr": 16080,
+          "stck_prpr": 15900,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 50,
-          "prdy_ctrt": 0.31,
+          "prdy_vrss": 230,
+          "prdy_ctrt": 1.43,
           "stck_oprc": 16270,
           "stck_hgpr": 16450,
-          "stck_lwpr": 15970,
-          "acml_vol": 629478,
-          "acml_tr_pbmn": 10174,
-          "hoga_bsop_hour": "10:58:03"
+          "stck_lwpr": 15810,
+          "acml_vol": 1615369,
+          "acml_tr_pbmn": 25867,
+          "hoga_bsop_hour": "20:00:00"
         }
       },
       "investor": {
@@ -945,16 +889,16 @@
           {
             "date": "20261224",
             "provisional": true,
-            "close": 16080,
-            "chg_rate_abs": 0.31,
-            "volume": 629478,
-            "foreign_net": 0,
-            "foreign_net_alt": 0,
-            "institution_net": 0,
-            "individual_net": 0,
-            "program_net": -31244,
-            "foreign_ratio": 28.64,
-            "chg_rate": -0.68
+            "close": 15900,
+            "chg_rate_abs": 1.43,
+            "volume": 1615369,
+            "foreign_net": -241170,
+            "foreign_net_alt": -334887,
+            "institution_net": -226341,
+            "individual_net": 470373,
+            "program_net": -130559,
+            "foreign_ratio": 28.6,
+            "chg_rate": -1.79
           },
           {
             "date": "20261223",
@@ -1079,21 +1023,7 @@
             "institution_net": 190225,
             "individual_net": -67677,
             "program_net": -147077,
-            "foreign_ratio": 28.68,
-            "chg_rate": -1.13
-          },
-          {
-            "date": "20261210",
-            "provisional": false,
-            "close": 15880,
-            "chg_rate_abs": 0.57,
-            "volume": 3385987,
-            "foreign_net": 1034589,
-            "foreign_net_alt": 1081266,
-            "institution_net": -1044342,
-            "individual_net": 14341,
-            "program_net": 181459,
-            "foreign_ratio": 28.69
+            "foreign_ratio": 28.68
           }
         ]
       },
@@ -1101,26 +1031,26 @@
         "with_today_provisional": {
           "from_date": "20261218",
           "to_date": "20261224",
-          "foreign_sell_streak_days": 0,
-          "foreign_5d_sum": 300016.0,
+          "foreign_sell_streak_days": 1,
+          "foreign_5d_sum": 58846.0,
           "foreign_prev5d_sum": -87629.0,
-          "institution_5d_sum": 1348934.0,
-          "both_selling_latest": false
+          "institution_5d_sum": 1122593.0,
+          "both_selling_latest": true
         },
         "confirmed_only": {
           "from_date": "20261217",
           "to_date": "20261223",
           "foreign_sell_streak_days": 0,
           "foreign_5d_sum": 671192.0,
-          "foreign_prev5d_sum": 575784.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": 1036852.0,
           "both_selling_latest": false
         }
       },
-      "pnl_pct_vs_avg": -11.21,
+      "pnl_pct_vs_avg": -12.2,
       "prev_close_krx": 16190.0,
-      "chg_vs_prev_close": -110.0,
-      "chg_rate_vs_prev_close": -0.68
+      "chg_vs_prev_close": -290.0,
+      "chg_rate_vs_prev_close": -1.79
     }
   ],
   "watchlist": [
@@ -1133,32 +1063,32 @@
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*SK하이닉스",
-          "stck_prpr": 1187000,
+          "stck_prpr": 1175000,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 10000,
-          "prdy_ctrt": 0.85,
+          "prdy_vrss": 2000,
+          "prdy_ctrt": 0.17,
           "stck_oprc": 1198000,
           "stck_hgpr": 1208000,
           "stck_lwpr": 1171000,
-          "acml_vol": 1096296,
-          "acml_tr_pbmn": 1304513,
-          "hoga_bsop_hour": "10:58:05"
+          "acml_vol": 2754047,
+          "acml_tr_pbmn": 3260823,
+          "hoga_bsop_hour": "20:00:00"
         },
         "KRX": {
           "market": "KRX",
           "rsp_cd": "00000",
           "rsp_msg": "조회가 완료되었습니다.",
           "iem_nm": "*SK하이닉스",
-          "stck_prpr": 1187000,
+          "stck_prpr": 1175000,
           "prdy_vrss_sign": "",
-          "prdy_vrss": 10000,
-          "prdy_ctrt": 0.85,
+          "prdy_vrss": 2000,
+          "prdy_ctrt": 0.17,
           "stck_oprc": 1201000,
           "stck_hgpr": 1208000,
           "stck_lwpr": 1171000,
-          "acml_vol": 632078,
-          "acml_tr_pbmn": 751041,
-          "hoga_bsop_hour": "10:58:06"
+          "acml_vol": 1819439,
+          "acml_tr_pbmn": 2152324,
+          "hoga_bsop_hour": "20:00:00"
         }
       },
       "investor": {
@@ -1169,16 +1099,16 @@
           {
             "date": "20261224",
             "provisional": true,
-            "close": 1187000,
-            "chg_rate_abs": 0.85,
-            "volume": 632078,
-            "foreign_net": 0,
-            "foreign_net_alt": 0,
-            "institution_net": 0,
-            "individual_net": 0,
-            "program_net": -215,
-            "foreign_ratio": 49.04,
-            "chg_rate": 0.0
+            "close": 1175000,
+            "chg_rate_abs": 0.17,
+            "volume": 1819439,
+            "foreign_net": -121794,
+            "foreign_net_alt": -32511,
+            "institution_net": 386821,
+            "individual_net": -255937,
+            "program_net": 189532,
+            "foreign_ratio": 49.03,
+            "chg_rate": -1.01
           },
           {
             "date": "20261223",
@@ -1303,21 +1233,7 @@
             "institution_net": -201753,
             "individual_net": 331009,
             "program_net": -566029,
-            "foreign_ratio": 49.16,
-            "chg_rate": -4.71
-          },
-          {
-            "date": "20261210",
-            "provisional": false,
-            "close": 1253000,
-            "chg_rate_abs": 1.95,
-            "volume": 3310399,
-            "foreign_net": -406458,
-            "foreign_net_alt": -363256,
-            "institution_net": 84115,
-            "individual_net": -349415,
-            "program_net": -48193,
-            "foreign_ratio": 49.29
+            "foreign_ratio": 49.16
           }
         ]
       },
@@ -1325,10 +1241,10 @@
         "with_today_provisional": {
           "from_date": "20261218",
           "to_date": "20261224",
-          "foreign_sell_streak_days": 0,
-          "foreign_5d_sum": -209793.0,
+          "foreign_sell_streak_days": 1,
+          "foreign_5d_sum": -331587.0,
           "foreign_prev5d_sum": -1698405.0,
-          "institution_5d_sum": 476416.0,
+          "institution_5d_sum": 863237.0,
           "both_selling_latest": false
         },
         "confirmed_only": {
@@ -1336,14 +1252,14 @@
           "to_date": "20261223",
           "foreign_sell_streak_days": 0,
           "foreign_5d_sum": -168090.0,
-          "foreign_prev5d_sum": -2146566.0,
+          "foreign_prev5d_sum": null,
           "institution_5d_sum": 683639.0,
           "both_selling_latest": false
         }
       },
       "prev_close_krx": 1187000.0,
-      "chg_vs_prev_close": 0.0,
-      "chg_rate_vs_prev_close": 0.0
+      "chg_vs_prev_close": -12000.0,
+      "chg_rate_vs_prev_close": -1.01
     }
   ],
   "errors": []
