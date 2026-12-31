@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T14:40:23",
+  "fetched_at": "2026-12-31T01:58:45",
   "source": "NH투자증권 Namuh PLUG OpenAPI",
   "stocks": [
     {
@@ -48,7 +48,7 @@
         "days": [
           {
             "date": "20261230",
-            "provisional": true,
+            "provisional": false,
             "close": 157000,
             "chg_rate_abs": 2.85,
             "volume": 342779,
@@ -198,19 +198,19 @@
           "both_selling_latest": true
         },
         "confirmed_only": {
-          "from_date": "20261222",
-          "to_date": "20261229",
-          "foreign_sell_streak_days": 0,
-          "foreign_5d_sum": 133132.0,
-          "foreign_prev5d_sum": null,
-          "institution_5d_sum": 175516.0,
-          "both_selling_latest": false
+          "from_date": "20261223",
+          "to_date": "20261230",
+          "foreign_sell_streak_days": 1,
+          "foreign_5d_sum": 77858.0,
+          "foreign_prev5d_sum": 80547.0,
+          "institution_5d_sum": 116667.0,
+          "both_selling_latest": true
         }
       },
       "pnl_pct_vs_avg": -5.54,
-      "prev_close_krx": 160900.0,
-      "chg_vs_prev_close": -3900.0,
-      "chg_rate_vs_prev_close": -2.42
+      "prev_close_krx": 157000.0,
+      "chg_vs_prev_close": 0.0,
+      "chg_rate_vs_prev_close": 0.0
     },
     {
       "name": "KT&G",
@@ -258,7 +258,7 @@
         "days": [
           {
             "date": "20261230",
-            "provisional": true,
+            "provisional": false,
             "close": 160300,
             "chg_rate_abs": 0.31,
             "volume": 128415,
@@ -408,19 +408,19 @@
           "both_selling_latest": false
         },
         "confirmed_only": {
-          "from_date": "20261222",
-          "to_date": "20261229",
+          "from_date": "20261223",
+          "to_date": "20261230",
           "foreign_sell_streak_days": 0,
-          "foreign_5d_sum": 88314.0,
-          "foreign_prev5d_sum": null,
-          "institution_5d_sum": -143084.0,
+          "foreign_5d_sum": 89720.0,
+          "foreign_prev5d_sum": 125265.0,
+          "institution_5d_sum": -115725.0,
           "both_selling_latest": false
         }
       },
       "pnl_pct_vs_avg": -6.4,
-      "prev_close_krx": 159800.0,
-      "chg_vs_prev_close": 500.0,
-      "chg_rate_vs_prev_close": 0.31
+      "prev_close_krx": 160300.0,
+      "chg_vs_prev_close": 0.0,
+      "chg_rate_vs_prev_close": 0.0
     },
     {
       "name": "KB금융",
@@ -468,7 +468,7 @@
         "days": [
           {
             "date": "20261230",
-            "provisional": true,
+            "provisional": false,
             "close": 142400,
             "chg_rate_abs": 1.66,
             "volume": 589234,
@@ -618,19 +618,19 @@
           "both_selling_latest": false
         },
         "confirmed_only": {
-          "from_date": "20261222",
-          "to_date": "20261229",
-          "foreign_sell_streak_days": 1,
-          "foreign_5d_sum": 140271.0,
-          "foreign_prev5d_sum": null,
-          "institution_5d_sum": 41300.0,
+          "from_date": "20261223",
+          "to_date": "20261230",
+          "foreign_sell_streak_days": 0,
+          "foreign_5d_sum": 54624.0,
+          "foreign_prev5d_sum": 278891.0,
+          "institution_5d_sum": 31497.0,
           "both_selling_latest": false
         }
       },
       "pnl_pct_vs_avg": -17.33,
-      "prev_close_krx": 144700.0,
-      "chg_vs_prev_close": -2300.0,
-      "chg_rate_vs_prev_close": -1.59
+      "prev_close_krx": 142400.0,
+      "chg_vs_prev_close": 0.0,
+      "chg_rate_vs_prev_close": 0.0
     },
     {
       "name": "삼성전자",
@@ -678,7 +678,7 @@
         "days": [
           {
             "date": "20261230",
-            "provisional": true,
+            "provisional": false,
             "close": 176500,
             "chg_rate_abs": 2.54,
             "volume": 11050802,
@@ -828,19 +828,19 @@
           "both_selling_latest": true
         },
         "confirmed_only": {
-          "from_date": "20261222",
-          "to_date": "20261229",
-          "foreign_sell_streak_days": 1,
-          "foreign_5d_sum": -3361271.0,
-          "foreign_prev5d_sum": null,
-          "institution_5d_sum": 8028048.0,
-          "both_selling_latest": false
+          "from_date": "20261223",
+          "to_date": "20261230",
+          "foreign_sell_streak_days": 2,
+          "foreign_5d_sum": -2505024.0,
+          "foreign_prev5d_sum": -8055838.0,
+          "institution_5d_sum": 5296869.0,
+          "both_selling_latest": true
         }
       },
       "pnl_pct_vs_avg": -19.86,
-      "prev_close_krx": 180400.0,
-      "chg_vs_prev_close": -3900.0,
-      "chg_rate_vs_prev_close": -2.16
+      "prev_close_krx": 176500.0,
+      "chg_vs_prev_close": 0.0,
+      "chg_rate_vs_prev_close": 0.0
     },
     {
       "name": "삼성중공업",
@@ -888,7 +888,7 @@
         "days": [
           {
             "date": "20261230",
-            "provisional": true,
+            "provisional": false,
             "close": 15910,
             "chg_rate_abs": 0.25,
             "volume": 1596498,
@@ -1038,19 +1038,19 @@
           "both_selling_latest": false
         },
         "confirmed_only": {
-          "from_date": "20261222",
-          "to_date": "20261229",
+          "from_date": "20261223",
+          "to_date": "20261230",
           "foreign_sell_streak_days": 0,
-          "foreign_5d_sum": 1016978.0,
-          "foreign_prev5d_sum": null,
-          "institution_5d_sum": 392860.0,
+          "foreign_5d_sum": 1773632.0,
+          "foreign_prev5d_sum": 573266.0,
+          "institution_5d_sum": -519342.0,
           "both_selling_latest": false
         }
       },
       "pnl_pct_vs_avg": -12.15,
-      "prev_close_krx": 15810.0,
-      "chg_vs_prev_close": 100.0,
-      "chg_rate_vs_prev_close": 0.63
+      "prev_close_krx": 15910.0,
+      "chg_vs_prev_close": 0.0,
+      "chg_rate_vs_prev_close": 0.0
     }
   ],
   "watchlist": [
@@ -1098,7 +1098,7 @@
         "days": [
           {
             "date": "20261230",
-            "provisional": true,
+            "provisional": false,
             "close": 1129000,
             "chg_rate_abs": 2.42,
             "volume": 1550248,
@@ -1248,18 +1248,18 @@
           "both_selling_latest": false
         },
         "confirmed_only": {
-          "from_date": "20261222",
-          "to_date": "20261229",
-          "foreign_sell_streak_days": 1,
-          "foreign_5d_sum": -173607.0,
-          "foreign_prev5d_sum": null,
-          "institution_5d_sum": 930991.0,
-          "both_selling_latest": true
+          "from_date": "20261223",
+          "to_date": "20261230",
+          "foreign_sell_streak_days": 0,
+          "foreign_5d_sum": 89249.0,
+          "foreign_prev5d_sum": -554024.0,
+          "institution_5d_sum": 588444.0,
+          "both_selling_latest": false
         }
       },
-      "prev_close_krx": 1156000.0,
-      "chg_vs_prev_close": -27000.0,
-      "chg_rate_vs_prev_close": -2.34
+      "prev_close_krx": 1129000.0,
+      "chg_vs_prev_close": 0.0,
+      "chg_rate_vs_prev_close": 0.0
     }
   ],
   "errors": []
